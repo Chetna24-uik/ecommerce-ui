@@ -1,0 +1,13 @@
+/* App Component Styles */
+.app {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.main-content {
+  flex: 1;
+  padding-top: 20px;
+  background-color: var(--surface);
+  min-height: calc(100vh - 80px);
+}
